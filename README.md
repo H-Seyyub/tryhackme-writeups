@@ -1,2 +1,2 @@
 # tryhackme-writeups
-My TryHackMe room write-ups, notes, and cybersecurity learning journey.
+![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/huseyneliyevseyyub14.png)
